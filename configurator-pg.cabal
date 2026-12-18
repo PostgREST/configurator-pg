@@ -10,8 +10,8 @@ description:
   Its aim is primarily to allow updating programs that depend on
   configurator-ng to new versions of GHC without changing the
   configuration file format.
-homepage:            https://github.com/robx/configurator-pg
-bug-reports:         https://github.com/robx/configurator-pg/issues
+homepage:            https://github.com/PostgREST/configurator-pg
+bug-reports:         https://github.com/PostgREST/configurator-pg/issues
 license:             BSD3
 license-file:        LICENSE
 author:              Robert Vollmert
