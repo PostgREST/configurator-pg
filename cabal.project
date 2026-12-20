@@ -4,3 +4,6 @@ packages: .
 -- try removing cabal.project in the future.
 tests: True
 
+allow-newer:
+  , protolude:base
+  , protolude:containers
